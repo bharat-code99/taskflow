@@ -24,7 +24,7 @@ export default function Button({
         ${variants[variant]} ${className}`}
       {...props}
     >
-      <Spinner className="h-4 w-4"/>
+      {loading && <Spinner className="h-4 w-4" />}
       {children}
     </button>
   );
